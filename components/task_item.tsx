@@ -1,8 +1,8 @@
 interface Task {
-id: number;
+id?: number;
 name: string;
 description: string | null;
-status?: 'completed' | 'in-progress' | `won't do`;
+status?: 'completed' | 'in-progress' | `won't do` | 'to-do';
 }
 interface TaskItemProps {
     task: Task;
